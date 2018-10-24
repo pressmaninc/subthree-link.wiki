@@ -1,0 +1,30 @@
+# subthree_link_screen_id
+## Overview
+This hook allows you to modify the valid page.
+## Parameters
+* $screen_ids – the valid page settings array.This can be modified and then returned.
+## Usage
+```php
+function my_subthree_link_screen_id( $screen_ids ) {
+	if ( in_array( 'edit-page', $screen_ids ) ) {
+		$key = array_search( 'edit-page', $screen_ids );
+		unset( $screen_ids[$key] );
+	}
+
+	$screen_ids[] = 'edit-custom-post-type';
+
+	return $screen_ids;
+}
+
+add_filter( 'subthree_link_screen_id', 'my_subthree_link_screen_id');
+```
+
+# subthree_link_query_vars
+## Overview
+## Parameters
+## Usage
+
+# subthree_link_change
+## Overview
+## Parameters
+## Usage
