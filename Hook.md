@@ -21,7 +21,9 @@ add_filter( 'subthree_link_screen_id', 'my_subthree_link_screen_id');
 
 # subthree_link_query_vars
 ## Overview
+This hook allows you to modify the valid query var.
 ## Parameters
+* $keys – the valid query var settings array.This can be modified and then returned.
 ## Usage
 
 # subthree_link_change
