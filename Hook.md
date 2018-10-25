@@ -42,5 +42,15 @@ add_filter( 'subthree_link_query_vars', 'my_subthree_link_query_vars');
 
 # subthree_link_change
 ## Overview
+This hook allows you to modify the view link.
 ## Parameters
+* $link – the link url string.This can be modified and then returned.
 ## Usage
+```php
+function my_subthree_link_change( $link ) {
+	$link = $link . '&hoge=huga';
+	return $link;
+}
+
+add_filter( 'subthree_link_change', 'my_subthree_link_change');
+```
